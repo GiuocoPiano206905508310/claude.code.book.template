@@ -697,6 +697,7 @@
       "https://www.mhlw.go.jp/stf/newpage_76126.html",
       "https://www.mhlw.go.jp/stf/newpage_77053.html",
       "https://www.mhlw.go.jp/stf/newpage_77054.html",
+      "https://www.mhlw.go.jp/stf/newpage_77663.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137096.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/jigyounushi/page09_00001.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/koureisha/index_00001.html",
@@ -772,6 +773,7 @@
       "https://www.mhlw.go.jp/stf/newpage_08355.html",
       "https://www.mhlw.go.jp/stf/newpage_21070.html",
       "https://www.mhlw.go.jp/stf/newpage_62238.html",
+      "https://www.mhlw.go.jp/stf/newpage_77316.html",
       "https://www.mhlw.go.jp/stf/newpage_shikinshiryo31.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000024540.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000052617.html",
@@ -1064,6 +1066,20 @@
       "title": "2026年11月27日掲載 国民年金保険料の月次納付率について（令和８年９月末現在） NEW",
       "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/index.html",
       "publishedAt": "2026-11-27T00:00:00.000",
+      "datedOnPage": false
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/newpage_77663.html",
+      "title": "2026年12月1日掲載 生涯現役地域づくり環境整備事業情報交換会（令和８年度）を開催しました NEW",
+      "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/koureisha/index.html",
+      "publishedAt": "2026-12-01T00:00:00.000",
+      "datedOnPage": false
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/newpage_77316.html",
+      "title": "2026年12月1日掲載 第24回年金広報検討会 NEW",
+      "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/index.html",
+      "publishedAt": "2026-12-01T00:00:00.000",
       "datedOnPage": false
     }
   ]
