@@ -62,6 +62,7 @@
       "https://www.mhlw.go.jp/content/11200000/001743765.pdf",
       "https://www.mhlw.go.jp/content/11200000/001770211.pdf",
       "https://www.mhlw.go.jp/content/11200000/001771706.pdf",
+      "https://www.mhlw.go.jp/content/11200000/001775578.pdf",
       "https://www.mhlw.go.jp/content/2023_Pamphlet_B.pdf",
       "https://www.mhlw.go.jp/content/2023_Pamphlet_T.pdf",
       "https://www.mhlw.go.jp/content/2023_Pamphlet_TH.pdf",
@@ -1088,6 +1089,13 @@
       "title": "2026年11月24日掲載 12月は「職場のハラスメント撲滅月間」です NEW",
       "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyoukintou/index.html",
       "publishedAt": "2026-12-02T00:00:00.000",
+      "datedOnPage": false
+    },
+    {
+      "url": "https://www.mhlw.go.jp/content/11200000/001775578.pdf",
+      "title": "労働者代表の適正な選出について 令和８年11月",
+      "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000056460.html",
+      "publishedAt": "2026-12-03T00:00:00.000",
       "datedOnPage": false
     }
   ]
