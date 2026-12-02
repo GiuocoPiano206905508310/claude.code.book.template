@@ -305,6 +305,7 @@
       "https://www.mhlw.go.jp/stf/newpage_32753.html",
       "https://www.mhlw.go.jp/stf/newpage_46981.html",
       "https://www.mhlw.go.jp/stf/newpage_76271.html",
+      "https://www.mhlw.go.jp/stf/newpage_77623.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000046152.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000070286_00001.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000091025.html",
@@ -1080,6 +1081,13 @@
       "title": "2026年12月1日掲載 第24回年金広報検討会 NEW",
       "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/index.html",
       "publishedAt": "2026-12-01T00:00:00.000",
+      "datedOnPage": false
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/newpage_77623.html",
+      "title": "2026年11月24日掲載 12月は「職場のハラスメント撲滅月間」です NEW",
+      "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyoukintou/index.html",
+      "publishedAt": "2026-12-02T00:00:00.000",
       "datedOnPage": false
     }
   ]
