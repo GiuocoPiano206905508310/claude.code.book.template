@@ -142,6 +142,7 @@
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00454.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000197308.html",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/haigusha_00005.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/dengue_fever_qa_00007.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/dengue_fever_qa_00018.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/index.html",
@@ -1095,6 +1096,13 @@
       "url": "https://www.mhlw.go.jp/content/11200000/001775578.pdf",
       "title": "労働者代表の適正な選出について 令和８年11月",
       "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000056460.html",
+      "publishedAt": "2026-12-03T00:00:00.000",
+      "datedOnPage": false
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/haigusha_00005.html",
+      "title": "2026年12月3日更新 資金移動業者の口座への賃金支払に関する資金移動業者向けガイドラインの別紙様式第１号～第13号 NEW",
+      "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/index.html",
       "publishedAt": "2026-12-03T00:00:00.000",
       "datedOnPage": false
     }
