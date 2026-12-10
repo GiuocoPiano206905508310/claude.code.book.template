@@ -130,6 +130,7 @@
       "https://www.mhlw.go.jp/stf/newpage_76800.html",
       "https://www.mhlw.go.jp/stf/newpage_77311.html",
       "https://www.mhlw.go.jp/stf/newpage_77457.html",
+      "https://www.mhlw.go.jp/stf/newpage_77808.html",
       "https://www.mhlw.go.jp/stf/roudoukijyunkantokusyo-chatbot.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000041788.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000053725.html",
@@ -700,6 +701,7 @@
       "https://www.mhlw.go.jp/stf/newpage_76126.html",
       "https://www.mhlw.go.jp/stf/newpage_77053.html",
       "https://www.mhlw.go.jp/stf/newpage_77054.html",
+      "https://www.mhlw.go.jp/stf/newpage_77428.html",
       "https://www.mhlw.go.jp/stf/newpage_77663.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137096.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/jigyounushi/page09_00001.html",
@@ -1104,6 +1106,20 @@
       "title": "2026年12月3日更新 資金移動業者の口座への賃金支払に関する資金移動業者向けガイドラインの別紙様式第１号～第13号 NEW",
       "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/index.html",
       "publishedAt": "2026-12-03T00:00:00.000",
+      "datedOnPage": false
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/newpage_77808.html",
+      "title": "2026年12月10日掲載 令和８年度「安全優良職長厚生労働大臣顕彰」受賞者を決定しました NEW",
+      "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/index.html",
+      "publishedAt": "2026-12-10T00:00:00.000",
+      "datedOnPage": false
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/newpage_77428.html",
+      "title": "2026年12月10日掲載 「生涯現役地域づくり環境整備事業（令和８年度開始分・第２次募集）」の実施団体候補を決定 NEW",
+      "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/koureisha/index.html",
+      "publishedAt": "2026-12-10T00:00:00.000",
       "datedOnPage": false
     }
   ]
