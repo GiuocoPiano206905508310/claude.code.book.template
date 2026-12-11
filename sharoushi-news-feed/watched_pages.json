@@ -131,6 +131,7 @@
       "https://www.mhlw.go.jp/stf/newpage_77311.html",
       "https://www.mhlw.go.jp/stf/newpage_77457.html",
       "https://www.mhlw.go.jp/stf/newpage_77808.html",
+      "https://www.mhlw.go.jp/stf/newpage_77987.html",
       "https://www.mhlw.go.jp/stf/roudoukijyunkantokusyo-chatbot.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000041788.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000053725.html",
@@ -149,6 +150,7 @@
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/index.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/index.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyoukintou/zaitaku/index_00002.html",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/anzen/anzeneisei03.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/anzen/jushou.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/anzen/newpage_00007.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/anzen/toukei.html",
@@ -1120,6 +1122,20 @@
       "title": "2026年12月10日掲載 「生涯現役地域づくり環境整備事業（令和８年度開始分・第２次募集）」の実施団体候補を決定 NEW",
       "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/koureisha/index.html",
       "publishedAt": "2026-12-10T00:00:00.000",
+      "datedOnPage": false
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/newpage_77987.html",
+      "title": "2026年12月11日掲載 一人親方の特別加入団体の保険関係消滅について NEW",
+      "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/index.html",
+      "publishedAt": "2026-12-11T00:00:00.000",
+      "datedOnPage": false
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/anzen/anzeneisei03.html",
+      "title": "2026年12月11日更新 職場における化学物質対策について NEW",
+      "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/index.html",
+      "publishedAt": "2026-12-11T00:00:00.000",
       "datedOnPage": false
     }
   ]
