@@ -737,6 +737,7 @@
       "https://www.mhlw.go.jp/stf/newpage_76724.html",
       "https://www.mhlw.go.jp/stf/newpage_77012.html",
       "https://www.mhlw.go.jp/stf/newpage_77448.html",
+      "https://www.mhlw.go.jp/stf/newpage_77979.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000077386_00019.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000079194_00005.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000079194_00006.html",
@@ -1136,6 +1137,13 @@
       "title": "2026年12月11日更新 職場における化学物質対策について NEW",
       "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/index.html",
       "publishedAt": "2026-12-11T00:00:00.000",
+      "datedOnPage": false
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/newpage_77979.html",
+      "title": "2026年12月15日掲載 「第147回労働政策審議会障害者雇用分科会」を開催します（開催案内） NEW",
+      "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/shougaishakoyou/index.html",
+      "publishedAt": "2026-12-15T00:00:00.000",
       "datedOnPage": false
     }
   ]
