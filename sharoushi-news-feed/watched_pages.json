@@ -131,6 +131,8 @@
       "https://www.mhlw.go.jp/stf/newpage_77311.html",
       "https://www.mhlw.go.jp/stf/newpage_77457.html",
       "https://www.mhlw.go.jp/stf/newpage_77808.html",
+      "https://www.mhlw.go.jp/stf/newpage_77975.html",
+      "https://www.mhlw.go.jp/stf/newpage_77981.html",
       "https://www.mhlw.go.jp/stf/newpage_77987.html",
       "https://www.mhlw.go.jp/stf/roudoukijyunkantokusyo-chatbot.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000041788.html",
@@ -311,6 +313,7 @@
       "https://www.mhlw.go.jp/stf/newpage_46981.html",
       "https://www.mhlw.go.jp/stf/newpage_76271.html",
       "https://www.mhlw.go.jp/stf/newpage_77623.html",
+      "https://www.mhlw.go.jp/stf/newpage_78114.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000046152.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000070286_00001.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000091025.html",
@@ -1144,6 +1147,27 @@
       "title": "2026年12月15日掲載 「第147回労働政策審議会障害者雇用分科会」を開催します（開催案内） NEW",
       "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/shougaishakoyou/index.html",
       "publishedAt": "2026-12-15T00:00:00.000",
+      "datedOnPage": false
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/newpage_77981.html",
+      "title": "2026年12月16日更新 「令和７年度 石綿による疾病に関する労災保険給付などの請求・決定状況まとめ（確定値）」を公表します NEW",
+      "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/index.html",
+      "publishedAt": "2026-12-16T00:00:00.000",
+      "datedOnPage": false
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/newpage_77975.html",
+      "title": "2026年12月16日掲載 「令和７年度石綿ばく露作業による労災認定等事業場」を公表します NEW",
+      "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/index.html",
+      "publishedAt": "2026-12-16T00:00:00.000",
+      "datedOnPage": false
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/newpage_78114.html",
+      "title": "2026年12月16日掲載 モデル事業最終発表会の開催について NEW",
+      "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyoukintou/index.html",
+      "publishedAt": "2026-12-16T00:00:00.000",
       "datedOnPage": false
     }
   ]
