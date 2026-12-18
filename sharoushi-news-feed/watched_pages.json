@@ -130,6 +130,7 @@
       "https://www.mhlw.go.jp/stf/newpage_76800.html",
       "https://www.mhlw.go.jp/stf/newpage_77311.html",
       "https://www.mhlw.go.jp/stf/newpage_77457.html",
+      "https://www.mhlw.go.jp/stf/newpage_77783.html",
       "https://www.mhlw.go.jp/stf/newpage_77808.html",
       "https://www.mhlw.go.jp/stf/newpage_77975.html",
       "https://www.mhlw.go.jp/stf/newpage_77981.html",
@@ -708,6 +709,7 @@
       "https://www.mhlw.go.jp/stf/newpage_77054.html",
       "https://www.mhlw.go.jp/stf/newpage_77428.html",
       "https://www.mhlw.go.jp/stf/newpage_77663.html",
+      "https://www.mhlw.go.jp/stf/newpage_78028.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137096.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/jigyounushi/page09_00001.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/koureisha/index_00001.html",
@@ -741,6 +743,7 @@
       "https://www.mhlw.go.jp/stf/newpage_77012.html",
       "https://www.mhlw.go.jp/stf/newpage_77448.html",
       "https://www.mhlw.go.jp/stf/newpage_77979.html",
+      "https://www.mhlw.go.jp/stf/newpage_78061.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000077386_00019.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000079194_00005.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000079194_00006.html",
@@ -1168,6 +1171,27 @@
       "title": "2026年12月16日掲載 モデル事業最終発表会の開催について NEW",
       "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyoukintou/index.html",
       "publishedAt": "2026-12-16T00:00:00.000",
+      "datedOnPage": false
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/newpage_77783.html",
+      "title": "2026年12月18日掲載 令和８年度第11回「石綿に係る疾病の業務上外に関する検討会」を開催します NEW",
+      "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/index.html",
+      "publishedAt": "2026-12-18T00:00:00.000",
+      "datedOnPage": false
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/newpage_78028.html",
+      "title": "2026年12月18日掲載 令和８年「高年齢者雇用状況等報告」の集計結果を公表します NEW",
+      "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/koureisha/index.html",
+      "publishedAt": "2026-12-18T00:00:00.000",
+      "datedOnPage": false
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/newpage_78061.html",
+      "title": "2026年12月18日掲載 令和８年 障害者雇用状況の集計結果 NEW",
+      "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/shougaishakoyou/index.html",
+      "publishedAt": "2026-12-18T00:00:00.000",
       "datedOnPage": false
     }
   ]
