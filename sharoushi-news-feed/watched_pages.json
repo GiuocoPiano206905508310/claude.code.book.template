@@ -681,6 +681,7 @@
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/haken-shoukai/shoukainitsuite.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/haken-shoukai/shoukaishukei.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/haken-shoukai/yuugaiboshuu.html",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/newpage_68032.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/seizouukeoiyuryotekisei.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyoukintou/zaitaku/index_00002.html",
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/roudoushahakennjigyou.html",
@@ -782,6 +783,7 @@
       "https://www.mhlw.go.jp/stf/houdou/newpage_00241.html",
       "https://www.mhlw.go.jp/stf/houdou/newpage_00242.html",
       "https://www.mhlw.go.jp/stf/houdou/newpage_00246.html",
+      "https://www.mhlw.go.jp/stf/houdou/newpage_00247.html",
       "https://www.mhlw.go.jp/stf/houdou/newpage_75927.html",
       "https://www.mhlw.go.jp/stf/nenkin_shikumi.html",
       "https://www.mhlw.go.jp/stf/newpage_08355.html",
@@ -1192,6 +1194,20 @@
       "title": "2026年12月18日掲載 令和８年 障害者雇用状況の集計結果 NEW",
       "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/shougaishakoyou/index.html",
       "publishedAt": "2026-12-18T00:00:00.000",
+      "datedOnPage": false
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/newpage_68032.html",
+      "title": "2026年12月25日掲載 職業紹介事業における職種別手数料、離職状況について NEW",
+      "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/haken-shoukai/index.html",
+      "publishedAt": "2026-12-25T00:00:00.000",
+      "datedOnPage": false
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/houdou/newpage_00247.html",
+      "title": "2026年12月25日掲載 国民年金保険料の月次納付率について（令和８年10月末現在） NEW",
+      "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/index.html",
+      "publishedAt": "2026-12-25T00:00:00.000",
       "datedOnPage": false
     }
   ]
